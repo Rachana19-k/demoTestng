@@ -1,10 +1,14 @@
 package com.testNGpractice;
 
 public class DemoTest {
+
+ 
 	
-public static void main(String [] args)
-{
-	System.out.println(" wertyu");
-}
+	public void practice() {
+		System.out.println();
+	}
+	
+
+	
 
 }
